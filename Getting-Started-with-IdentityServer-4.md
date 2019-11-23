@@ -1,3 +1,5 @@
+[Getting Started with IdentityServer 4 - Scott Brady](https://www.scottbrady91.com/Identity-Server/Getting-Started-with-IdentityServer-4)
+
 **OpenID Connect Discovery Document**
 The OpenID Connect Discovery Document (affectionately known as the disco doc) is available on every OpenID Connect provider at this well known endpoint (as per the spec). This document contains information such as the location of various endpoints (e.g. the token endpoint and the end session endpoint), the grant types the provider supports, the scopes it can provide, and so on. By having this standardised document, we open up the possibility of automatic integration.
 
